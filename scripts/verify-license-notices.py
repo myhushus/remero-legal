@@ -46,7 +46,8 @@ for path, document in pages.items():
         links_checked += 1
 
 manifest = json.loads((DATA / 'manifest.json').read_text())
-assert len(manifest) == 261
+assert len(manifest) == 262
+assert any(row['file'] == 'source-review-20261106.json' for row in manifest)
 assert len({r['file'] for r in manifest}) == len(manifest)
 assert {p.relative_to(DATA).as_posix() for p in DATA.rglob('*') if p.is_file() and p.name != 'manifest.json'} == {r['file'] for r in manifest}
 for row in manifest:
@@ -86,7 +87,8 @@ for marker in ('SpoqaHanSansNeo', 'SIL OPEN FONT LICENSE', 'OpenSSL', 'reactive-
 root = (PUBLIC / 'licenses/index.html').read_text()
 es = (PUBLIC / 'licenses/es/index.html').read_text()
 assert 'id="korean" lang="ko"' in root
-for text in (root, es):
+tr = (PUBLIC / 'licenses/tr/index.html').read_text()
+for text in (root, es, tr):
     for value in ('1.0.0+46', '1.0.0(45)', '168', '161', 'native-font-NOTICES.txt', 'SpoqaHanSansNeo-OFL.txt', 'android-flutter-NOTICES.txt', 'ios-flutter-NOTICES.txt'):
         assert value in text, value
     assert 'not yet verified' not in text
