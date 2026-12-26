@@ -36,3 +36,7 @@ html[lang="te"] h1,html[lang="te"] h2,html[lang="te"] h3{line-height:1.45}
 html[lang="ta"] table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 html[lang="ta"] h1,html[lang="ta"] h2,html[lang="ta"] h3{line-height:1.5}
 html[lang="ta"] .notice{overflow-wrap:anywhere}
+
+/* Keep Turkish headings, contact links and long notice tables readable. */
+html[lang="tr"] main{overflow-wrap:anywhere}
+html[lang="tr"] table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
