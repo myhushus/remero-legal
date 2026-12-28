@@ -37,6 +37,6 @@ html[lang="ta"] table{display:block;max-width:100%;overflow-x:auto;-webkit-overf
 html[lang="ta"] h1,html[lang="ta"] h2,html[lang="ta"] h3{line-height:1.5}
 html[lang="ta"] .notice{overflow-wrap:anywhere}
 
-/* Keep Turkish and Vietnamese headings, contact links and long notice tables readable. */
-html[lang="tr"] main,html[lang="vi"] main{overflow-wrap:anywhere}
-html[lang="tr"] table,html[lang="vi"] table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+/* Keep Turkish, Vietnamese and Malay headings, contact links and long notice tables readable. */
+html[lang="tr"] main,html[lang="vi"] main,html[lang="ms"] main{overflow-wrap:anywhere}
+html[lang="tr"] table,html[lang="vi"] table,html[lang="ms"] table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
